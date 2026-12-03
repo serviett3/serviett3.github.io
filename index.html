@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nohe Benac | Monteur vidéo</title>
+<meta name="description" content="Portfolio de Nohe Benac, monteur vidéo : Velmore, Truth Agence, La Main, Carjackers.">
+<meta name="theme-color" content="#030a07">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23030a07' d='M0 0h16v16H0z'/%3E%3Cpath fill='%2382ffc6' d='M3 4h2v2h2v2h2v2H7v2H5v2H3v-2h2v-2h2V8H5V6H3zM9 12h5v2H9z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/terminal-nb.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-ecran="intro">
+
+<section id="intro" aria-label="Accueil">
+  <video id="introVideo" muted loop playsinline autoplay aria-hidden="true"></video>
+  <div class="titre">
+    <h1><img src="img/portfolio.png" alt="Portfolio"></h1>
+    <p>Nohe Benac, monteur vidéo</p>
+    <button id="entrer" type="button"><kbd>ENTRÉE</kbd> Ouvrir<span class="curseur" aria-hidden="true"></span></button>
+  </div>
+</section>
+
+<main id="site" hidden>
+  <video id="fond" muted loop playsinline aria-hidden="true"></video>
+  <canvas id="particules" aria-hidden="true"></canvas>
+
+  <div class="bureau">
+    <aside class="cote" id="gauche" aria-hidden="true"></aside>
+
+    <div class="cadre ecran">
+      <span class="legende">NOHE BENAC 1.0</span>
+      <nav class="menu" id="menu" aria-label="Menu principal"></nav>
+      <div class="cadre interieur">
+        <h2 class="legende" id="titrePage"></h2>
+        <div class="page" id="page" tabindex="-1"></div>
+        <div class="touches">
+          <a id="cv" href="cv/CV-Nohe-Benac.pdf" download="CV-Nohe-Benac.pdf"><span class="k">F2 - </span>Télécharger le CV</a>
+          <button id="retour" type="button"><span class="k">ESC - </span>Retour</button>
+          <button id="son" type="button" aria-pressed="true"><span class="k">S - </span><span id="sonEtat">Son : oui</span></button>
+        </div>
+      </div>
+    </div>
+
+    <aside class="cote" id="droite" aria-hidden="true"></aside>
+  </div>
+</main>
+
+<dialog id="lecteur" aria-labelledby="lecteurTitre">
+  <div class="barre"><span id="lecteurTitre"></span><button id="fermer" type="button">ESC - Fermer</button></div>
+  <div id="lecteurCorps"></div>
+</dialog>
+
+<div id="noir" aria-hidden="true"><span class="curseur"></span></div>
+<div id="grain" aria-hidden="true"></div>
+<div id="lignes" aria-hidden="true"></div>
+
+<script src="contenu.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
