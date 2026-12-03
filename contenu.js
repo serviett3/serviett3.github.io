@@ -31,8 +31,9 @@ const CONTENU = [
     liste: [
       {
         nom: "Velmore", date: "2026", fenetre: "i-regence",
-        lignes: [["Poste", "Monteur vidéo"], ["Période", "2026, en cours"], ["Secteur", "Mode underground"], ["Format", "Séries de vidéos"], ["Diffusion", "Réseaux sociaux"]],
-        texte: "Montage de séries de vidéos pour la collection de vêtements Velmore, diffusées sur les réseaux sociaux, dont les Artefacts Oxy Denim, Régence et Perfecto.",
+        lignes: [["Poste", "Monteur vidéo"], ["Période", "2026, en cours"], ["Secteur", "Mode underground"], ["Format", "Séries de vidéos"], ["Diffusion", "Réseaux sociaux"], ["Compte", "@velmore.paris"]],
+        texte: "Montage de séries de vidéos pour la collection de vêtements Velmore, diffusées sur les réseaux sociaux, dont les Artefacts Oxy Denim, Régence et Perfecto. Beaucoup d'autres vidéos sont à voir sur le compte Instagram de la marque.",
+        actions: [{ nom: "Voir le compte Instagram", lien: "https://www.instagram.com/velmore.paris/" }],
       },
       {
         nom: "Truth Agence", date: "2025-26", fenetre: "truth.jpg",
@@ -86,6 +87,7 @@ const CONTENU = [
           { nom: "Artefact Oxy Denim", video: "p-oxy-denim" },
           { nom: "Artefact Régence", video: "p-regence" },
           { nom: "Artefact Perfecto", video: "p-perfecto" },
+          { nom: "D'autres vidéos sur Instagram", lien: "https://www.instagram.com/velmore.paris/" },
         ],
       },
     ],
