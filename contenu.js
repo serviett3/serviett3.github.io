@@ -31,7 +31,8 @@ const CONTENU = [
     liste: [
       {
         nom: "Velmore", date: "2026", fenetre: "i-regence",
-        lignes: [["Poste", "Monteur vidéo"], ["Période", "2026, en cours"], ["Secteur", "Mode underground"]],
+        lignes: [["Poste", "Monteur vidéo"], ["Période", "2026, en cours"], ["Secteur", "Mode underground"], ["Format", "Séries de vidéos"], ["Diffusion", "Réseaux sociaux"]],
+        texte: "Montage de séries de vidéos pour la collection de vêtements Velmore, diffusées sur les réseaux sociaux, dont les Artefacts Oxy Denim, Régence et Perfecto.",
       },
       {
         nom: "Truth Agence", date: "2025-26", fenetre: "truth.jpg",
